@@ -1,0 +1,9 @@
+{
+  "command": [
+    "{bash}",
+    "app.sh"
+  ],
+  "sample": "sample.tsv",
+  "invalid": "invalid.tsv",
+  "expected": "series\tstart\tend\tmissing_ranges\tduplicate_takes\tbackward_rows\nstudio\t3\t9\t4-5,8\t6\t8\nporch\t1\t3\t-\t-\t9\n"
+}
